@@ -1,0 +1,50 @@
+# Amerivora
+
+> Innovation Without Borders. Amerivora is a brother-led WordPress development and IT services company based in India, offering remote services.
+
+Co-founders: Subhendu Nayak and Shubham Biswas. Shubham has 8.6+ years of WordPress development experience.
+
+Contact: info@amerivora.com | +91 94779 81341
+Headquarters: Narayanalay Welfare Society, Bachaspati Para Road, Dakhinswar, Kolkata, West Bengal – 700076, India.
+Punjab: #71 Village, Ballomajra, Punjab 140307, India.
+
+## Pages
+- [Amerivora | WordPress Development, Bug Fixing & Security](https://www.amerivora.com/): Amerivora offers expert WordPress bug fixing, malware removal, upgrades, custom development, WooCommerce, speed optimization and technical SEO from India.
+- [About Amerivora | Meet Our WordPress Founders](https://www.amerivora.com/about.html): Meet Amerivora co-founders Subhendu Nayak and Shubham Biswas, a WordPress-first IT company based in Kolkata and Punjab, India.
+- [WordPress Services | Amerivora Development & Support](https://www.amerivora.com/services.html): Explore WordPress bug fixes, hacked-site cleanup, migration, PHP upgrades, custom plugins, WooCommerce, speed optimization and SEO services.
+- [WordPress Bug Fixing Services | Amerivora](https://www.amerivora.com/service-wordpress-bug-fixing.html): Resolve critical errors, broken pages, plugin conflicts and unexpected behavior without putting your live website at unnecessary risk.
+- [Malware Removal & Security Services | Amerivora](https://www.amerivora.com/service-wordpress-malware-removal.html): Recover hacked WordPress websites, remove malicious changes and strengthen protection against recurring compromises.
+- [Updates, Upgrades & Migration Services | Amerivora](https://www.amerivora.com/service-wordpress-updates-migration.html): Upgrade WordPress, PHP, themes and plugins with compatibility checks, backups and an agreed rollback strategy.
+- [Custom WordPress Development Services | Amerivora](https://www.amerivora.com/service-custom-wordpress-development.html): Build tailored themes, plugins and website features using maintainable WordPress architecture and clean code.
+- [WooCommerce Development Services | Amerivora](https://www.amerivora.com/service-woocommerce-development.html): Build, customize and troubleshoot online stores, from catalogs and checkout to payments and integrations.
+- [Speed & Performance Optimization Services | Amerivora](https://www.amerivora.com/service-wordpress-speed-optimization.html): Improve slow-loading sites through image optimization, caching, asset cleanup and database analysis.
+- [Website Maintenance & Support Services | Amerivora](https://www.amerivora.com/service-wordpress-maintenance.html): Keep your website reliable with proactive updates, backups, troubleshooting and technical maintenance.
+- [Technical SEO & AI Search Readiness Services | Amerivora](https://www.amerivora.com/service-technical-seo.html): Make important pages accessible and understandable to search engines with strong technical SEO foundations.
+- [Portfolio | Amerivora WordPress & Web Development Projects](https://www.amerivora.com/portfolio.html): Explore previous professional projects from Shubham Biswas, including nonprofit websites, WooCommerce, WordPress themes, custom platforms and performance work.
+- [Contact Amerivora | Get a WordPress Development Quote](https://www.amerivora.com/contact.html): Contact Amerivora for WordPress bug fixing, security, development and website support. +91 94779 81341 or info@amerivora.com. Kolkata and Punjab, India.
+- [Privacy Policy | Amerivora](https://www.amerivora.com/privacy-policy.html): How Amerivora handles information when you use this website or contact us.
+- [Terms & Conditions | Amerivora](https://www.amerivora.com/terms-conditions.html): Terms for using the Amerivora website and discussing development services.
+
+## Portfolio — previous professional work by Shubham Biswas
+- [Human Concern USA](https://www.amerivora.com/project-human-concern-usa.html): A nonprofit website featuring online donation forms, fundraising campaigns and a user-friendly donation experience.
+- [Hijrah](https://www.amerivora.com/project-hijrah.html): A charity website featuring online donations and fundraising functionality for humanitarian initiatives.
+- [Step Up Mobility](https://www.amerivora.com/project-step-up-mobility.html): A medical equipment online store with product listings, category management, a shopping cart and online purchasing.
+- [CryptoDnes](https://www.amerivora.com/project-cryptodnes.html): A multi-domain information platform with cryptocurrency news and content management functionality.
+- [VShapeUs](https://www.amerivora.com/project-vshapeus.html): A custom fitness platform with administrator, student and trainer roles, registration, trainer assignments, daily activity tracking and graphical reports.
+- [Rudra Tech Softwares](https://www.amerivora.com/project-rudra-tech-softwares.html): A corporate website showcasing technology services, business solutions, company information and client enquiries.
+- [PoojaVidhi](https://www.amerivora.com/project-poojavidhi.html): A devotional website with information about Hindu festivals, deities, aartis, puja rituals and worship procedures.
+- [Meridian RCM](https://www.amerivora.com/project-meridian-rcm.html): A healthcare-focused website showcasing medical services, healthcare solutions and business information.
+- [Perfect Solution](https://www.amerivora.com/project-perfect-solution.html): A service website for mobile phone, laptop and computer repair, featuring repair information and customer enquiries.
+- [Home Pro Medical](https://www.amerivora.com/project-home-pro-medical.html): A home healthcare and medical supplies website with product and service information and customer enquiry options.
+- [Fancy Print](https://www.amerivora.com/project-fancy-print.html): A WordPress site for a Malaysian printing business presenting its products and services, with performance optimization work.
+- [Tender Solutions](https://www.amerivora.com/project-tender-solutions.html): A business services website for tender solutions with service pages, enquiry forms and performance tuning.
+- [Coding Objects](https://www.amerivora.com/project-coding-objects.html): A detailed business website for a software and web development company, with service sections and contact options.
+- [The Spoiled Child](https://www.amerivora.com/project-the-spoiled-child.html): A WordPress brand website with performance tuning documented in Shubham's previous portfolio.
+- [Chayal el Chayal](https://www.amerivora.com/project-chayal-el-chayal.html): A WordPress website for a nonprofit organization to share its work and provide contact options.
+- [Varsity Cleaners](https://www.amerivora.com/project-varsity-cleaners.html): A Squarespace site for a cleaning business with service details and customer contact options.
+- [C Stars of Tomorrow](https://www.amerivora.com/project-c-stars-of-tomorrow.html): A Squarespace website for an organization presenting its programs and information in an editable layout.
+- [Casino Management Plugin](https://www.amerivora.com/project-casino-management-plugin.html): A previous custom WordPress plugin project involving structured listings, promotions and ratings.
+- [Todo Management App](https://www.amerivora.com/project-todo-management-app.html): A full-stack application built with Node.js, Express, MongoDB and React, including authentication, an admin panel and SMTP settings.
+
+Original portfolio: https://shubham197.github.io/portfolio/projects.html
+No search ranking or security outcomes are guaranteed.
