@@ -81,26 +81,10 @@ $(function(){
   }
   $(window).on('scroll resize',updateScroll);updateScroll();
   $back.on('click',function(){window.scrollTo({top:0,behavior:reduced?'auto':'smooth'});});
-  if(!reduced && 'IntersectionObserver' in window){
-    var $reveals=$('main .section .intro,main .section .service-card,main .section .team-card,main .section .process-card,main .finder').not('.portfolio-grid .project-card');
-    var watcher=new IntersectionObserver(function(entries){entries.forEach(function(entry){if(entry.isIntersecting){$(entry.target).addClass('visible');watcher.unobserve(entry.target);}});},{threshold:.06});
-    $reveals.each(function(){var rect=this.getBoundingClientRect();if(rect.top>window.innerHeight&&rect.height<window.innerHeight*1.8){$(this).addClass('reveal');watcher.observe(this);}});
-    $('html').addClass('reveal-ready');
-  }
-  // Enquiry composition. This static site does not send or save contact data.
+  // Preserve preselected services when following a quote link. The contact form itself is handled by contact.js.
   var $enquiry=$('#enquiry-form');
   if($enquiry.length){
     var params=new URLSearchParams(window.location.search), service=params.get('service');
     if(service){$('select[name=service] option').filter(function(){return this.value===service;}).prop('selected',true);}
-    function draft(){
-      return 'Hello Amerivora,\n\nI would like to discuss a project.\n\nName: '+$('#name').val()+'\nEmail: '+$('#email').val()+'\nPhone: '+$('#phone').val()+'\nWebsite: '+$('#website').val()+'\nService: '+$('#service').val()+'\n\nProject details:\n'+$('#message').val()+'\n\nThank you.';
-    }
-    function valid(){return $enquiry[0].reportValidity();}
-    function status(message){$('#form-status').text(message).prop('hidden',false);}
-    $enquiry.on('submit',function(e){e.preventDefault();if(!valid())return;var uri='mailto:info@amerivora.com?subject='+encodeURIComponent('Amerivora enquiry: '+$('#service').val())+'&body='+encodeURIComponent(draft());status('Your email draft is ready. Send it using your email app; the website does not send or store your enquiry automatically.');window.location.href=uri;});
-    $('#send-whatsapp').on('click',function(){if(!valid())return;status('Your WhatsApp message is ready. Review it and send it in WhatsApp.');window.open('https://wa.me/919477981341?text='+encodeURIComponent(draft()),'_blank','noopener,noreferrer');});
-    if(navigator.clipboard&&typeof navigator.clipboard.writeText==='function'){
-      $('#copy-enquiry').prop('hidden',false).on('click',function(){if(!valid())return;navigator.clipboard.writeText(draft()).then(function(){status('Your enquiry has been copied. Paste it into your preferred messaging app.');}).catch(function(){status('Copying is unavailable in this browser. Please use Compose Email or Send via WhatsApp.');});});
-    }
   }
 });
